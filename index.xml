@@ -2,11 +2,11 @@
 <level>
   <owner>Fistachka</owner>
   <repo>zaviruha2</repo>
-  <version>v1.0.2</version>
-  <next number="1" owner="Fistachka" repo="zaviruha"/>
+  <version>v1.0.3</version>
+  <next number="1" owner="Fistachka" repo="zaviruha3"/>
   <readme>
-    <ru>134f6df280417e5f0340a97789ac9d0902e5edee9be37989a2a056ed366348c0</ru>
-    <en>1b5aa38c9a0044a9ae8b67626bed75391a8ca3acc4187933123fa1ee35d6da0a</en>
+    <ru>30b4f83ef5c14ebbc905fa27c1290ae6eabb4ca9516de52ee56fb05a4ce24c90</ru>
+    <en>e1af8384557e788d49a44c11ea27e58912e36cc762d67e55ac568869fa30db9a</en>
   </readme>
   <license>b1b99f5538d1fd3702219bff50c665196dfa42f6ee755c37fe41a6178d6bc6e5</license>
   <exercise number="1">
