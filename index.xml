@@ -2,7 +2,7 @@
 <level>
   <owner>Fistachka</owner>
   <repo>zaviruha2</repo>
-  <version>v1.0.5</version>
+  <version>v1.0.6</version>
   <next number="1" owner="Fistachka" repo="zaviruha3"/>
   <readme>
     <ru>30b4f83ef5c14ebbc905fa27c1290ae6eabb4ca9516de52ee56fb05a4ce24c90</ru>
@@ -169,15 +169,15 @@
     <tonalities>8</tonalities>
     <video name="22t.mp4" size="1306445" type="video/mp4" volume="0.5">a749f11135dd4ee1c0a6427fe18429ac26d5e15208af8881db940113bf82c955</video>
     <notes>
-      <note number="1" values="7" ticks="190" durationTicks="41" ppq="96" velocity="0.74"/>
-      <note number="2" values="7" ticks="255" durationTicks="34" ppq="96" velocity="0.598"/>
-      <note number="3" values="68" ticks="294" durationTicks="86" ppq="96" velocity="0.803"/>
-      <note number="4" values="58" ticks="390" durationTicks="38" ppq="96" velocity="0.74"/>
-      <note number="5" values="7" ticks="447" durationTicks="25" ppq="96" velocity="0.654"/>
-      <note number="6" values="68" ticks="486" durationTicks="35" ppq="96" velocity="0.772"/>
-      <note number="7" values="58" ticks="543" durationTicks="32" ppq="96" velocity="0.717"/>
-      <note number="8" values="7" ticks="582" durationTicks="40" ppq="96" velocity="0.661"/>
-      <note number="9" values="68" ticks="637" durationTicks="83" ppq="96" velocity="0.827"/>
+      <note number="1" values="7" ticks="198" durationTicks="41" ppq="96" velocity="0.74"/>
+      <note number="2" values="7" ticks="257" durationTicks="34" ppq="96" velocity="0.598"/>
+      <note number="3" values="68" ticks="296" durationTicks="86" ppq="96" velocity="0.803"/>
+      <note number="4" values="58" ticks="392" durationTicks="38" ppq="96" velocity="0.74"/>
+      <note number="5" values="7" ticks="449" durationTicks="25" ppq="96" velocity="0.654"/>
+      <note number="6" values="68" ticks="488" durationTicks="35" ppq="96" velocity="0.772"/>
+      <note number="7" values="58" ticks="545" durationTicks="32" ppq="96" velocity="0.717"/>
+      <note number="8" values="7" ticks="584" durationTicks="40" ppq="96" velocity="0.661"/>
+      <note number="9" values="68" ticks="639" durationTicks="83" ppq="96" velocity="0.827"/>
       <note number="10" values="58" ticks="732" durationTicks="96" ppq="96" velocity="0.795"/>
     </notes>
   </exercise>
@@ -206,12 +206,11 @@
     <tonalities>8</tonalities>
     <video name="24t.mp4" size="1275915" type="video/mp4" volume="0.5">88c7f837827c06765204a24a2e98ce0a50524364f977135201182a01baff5345</video>
     <notes>
-      <note number="1" values="58" ticks="123" durationTicks="41" ppq="96" velocity="0.74"/>
-      <note number="2" values="48" ticks="182" durationTicks="34" ppq="96" velocity="0.624"/>
-      <note number="3" values="38" ticks="219" durationTicks="45" ppq="96" velocity="0.754"/>
-      <note number="4" values="28" ticks="276" durationTicks="31" ppq="96" velocity="0.686"/>
-      <note number="5" values="18" ticks="313" durationTicks="39" ppq="96" velocity="0.654"/>
-      <note number="6" values="18" ticks="362" durationTicks="43" ppq="96" velocity="0.772"/>
+      <note number="1" values="58" ticks="146" durationTicks="34" ppq="96" velocity="0.622"/>
+      <note number="2" values="48" ticks="183" durationTicks="45" ppq="96" velocity="0.748"/>
+      <note number="3" values="38" ticks="240" durationTicks="31" ppq="96" velocity="0.685"/>
+      <note number="4" values="28" ticks="277" durationTicks="39" ppq="96" velocity="0.654"/>
+      <note number="5" values="18" ticks="333" durationTicks="69" ppq="96" velocity="0.772"/>
     </notes>
   </exercise>
 </level>
