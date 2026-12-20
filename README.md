@@ -4,7 +4,7 @@
 ![4](https://github.com/user-attachments/assets/0ed2cf63-51c7-463a-b6c8-496f6e3a2626)
 
 <iframe width="315" height="560" src="https://www.youtube.com/embed/IVscUJ8zBSo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"allowfullscreen></iframe>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/AsU5E5TnjwI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/HSt7LjjoG2U" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"allowfullscreen></iframe>
 
 Белы снег, белы снег, белы снег, белы след,
 Белы снег, белы снег, белы снег, белы свет.
@@ -27,7 +27,7 @@ stolbitsa.com/fistachka/zaviruha<br><br>
 ![4](https://github.com/user-attachments/assets/0ed2cf63-51c7-463a-b6c8-496f6e3a2626)
 
 <iframe width="315" height="560" src="https://www.youtube.com/embed/UQGy0tpV6BM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"allowfullscreen></iframe>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/KRhHKlKgoic" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/b71-5nshmSk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"allowfullscreen></iframe>
 
 Bely sneg, bely sneg, bely sneg, bely sled,
 Bely sneg, bely sneg, bely sneg, bely svet.
